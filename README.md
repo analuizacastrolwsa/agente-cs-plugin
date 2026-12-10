@@ -19,7 +19,10 @@ O comando `/plugin` não abre no app desktop. Cole esta mensagem numa conversa d
 > marketplace "bagy-tray" com source github, repo "analuizacastrolwsa/agente-cs-plugin",
 > em extraKnownMarketplaces, e habilite o plugin "agente-cs-tray@bagy-tray" em enabledPlugins.
 
-Depois feche e abra o app e siga para o login (abaixo, depois de "Depois feche e abra").
+Depois feche e abra o app. Para fazer o login: vá em **Configurações → Conectores**,
+procure por `agente-cs-tray`, clique em conectar e entre com sua conta Google @bagy.com.br.
+Deve aparecer **Conectado**. O plugin aparece como "Desenvolvedor desconhecido" — é normal,
+é um plugin interno.
 
 ### No Claude Code pelo terminal
 
