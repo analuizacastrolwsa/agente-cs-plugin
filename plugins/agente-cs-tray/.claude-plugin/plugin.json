@@ -1,0 +1,6 @@
+{
+  "name": "agente-cs-tray",
+  "version": "1.0.0",
+  "description": "Consulta os dados do Agente de CS da Tray (conversas de WhatsApp, gatilhos enviados, funil de respostas e ligações de boas-vindas). Só leitura, login Google @bagy.com.br.",
+  "author": { "name": "Ana Castro" }
+}
